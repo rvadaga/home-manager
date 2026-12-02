@@ -92,6 +92,7 @@ in
       ".codex/AGENTS.md".text =
         builtins.readFile ../dotfiles/codex/AGENTS-base.md + "\n\n" + baseInstructions;
       ".claude/CLAUDE.md".text = baseInstructions;
+      ".claude/skills/socratic-tutor".source = ../dotfiles/claude/skills/socratic-tutor;
       ".claude/skills/sync-claude-settings/SKILL.md".source =
         ../dotfiles/claude/skills/sync-claude-settings/SKILL.md;
       ".claude/skills/diff-claude-settings/SKILL.md".source =
